@@ -2017,5 +2017,89 @@
       "hn_points": 179
     },
     "updated_at": "2026-12-01T14:48:59.536520+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "published_at": "2026-12-02T07:33:49.885480+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-01T17:45:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 176
+    },
+    "updated_at": "2026-12-02T07:59:26.775733+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/",
+    "published_at": "2026-12-02T07:33:49.888129+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-02T07:59:35.389166+00:00"
+  },
+  {
+    "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "published_at": "2026-12-02T07:33:49.890291+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-01T21:12:55+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-02T07:59:41.711170+00:00"
+  },
+  {
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "published_at": "2026-12-02T08:00:08.469953+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "source_name": "Wired",
+      "published_at": "2026-12-01T17:35:16+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-02T08:00:08.469953+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-02T07:33:49.894688+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-01T10:08:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-02T08:00:32.893040+00:00"
+  },
+  {
+    "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+    "published_at": "2026-12-02T07:33:49.896968+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend",
+      "source_name": "Creative Bloq",
+      "published_at": "2026-12-02T07:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-02T08:00:54.332357+00:00"
   }
 ]
