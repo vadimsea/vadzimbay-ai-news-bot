@@ -2101,5 +2101,15 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-02T08:00:54.332357+00:00"
+  },
+  {
+    "url": "promo://remote_belarus_weekly/2026-12-02",
+    "published_at": "2026-12-02T10:25:12.006282+00:00",
+    "status": "promo",
+    "metadata": {
+      "promo_key": "remote_belarus_weekly",
+      "day": "2026-12-02",
+      "published_at_local": "2026-12-02T13:25:11.448149+03:00"
+    }
   }
 ]
