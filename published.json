@@ -2111,5 +2111,83 @@
       "day": "2026-12-02",
       "published_at_local": "2026-12-02T13:25:11.448149+03:00"
     }
+  },
+  {
+    "url": "https://openmono.com/",
+    "published_at": "2026-12-02T14:33:49.212358+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenMono: The open-source mono font",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-02T02:50:06Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 273
+    }
+  },
+  {
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+    "published_at": "2026-12-02T14:33:49.214991+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Kotlin 2.5.0 Released",
+      "source_name": "JetBrains Blog",
+      "published_at": "2026-12-02T12:15:24+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/hintergrund/Code-Assistenten-mit-Frontier-Modellen-und-lokalen-LLMs-11542392.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+    "published_at": "2026-12-02T14:33:49.217223+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "heise+ | Code-Assistenten mit Frontier-Modellen und lokalen LLMs",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-02T06:30:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+    "published_at": "2026-12-02T14:33:49.219443+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+    "published_at": "2026-12-02T14:33:49.221712+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google now shows websites how many clicks its AI answers send",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-01T17:07:35+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://habr.com/ru/companies/dalee_group/articles/1111842/?utm_campaign=1111842&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-02T14:33:49.224006+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Готовый экран за 30 минут, или Как заставить Claude верстать страницы точно по макету Figma",
+      "source_name": "Habr Web Dev",
+      "published_at": "2026-12-02T07:23:44+00:00",
+      "language": "ru",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
