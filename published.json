@@ -2189,5 +2189,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published_at": "2026-12-03T06:04:28.135080+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 156
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "published_at": "2026-12-03T06:04:28.136982+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-02T19:01:43+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+    "published_at": "2026-12-03T06:04:28.138768+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-01T20:32:47+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-03T06:04:28.140376+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "„USB2SHELL“: Manipulierter USB-Stick führt zu Root-Rechten in Linux",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-02T12:10:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+    "published_at": "2026-12-03T06:04:28.141954+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
+      "source_name": "Marketing AI Institute",
+      "published_at": "2026-12-02T14:30:01+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "published_at": "2026-12-03T06:04:28.143586+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-02T20:37:49+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
