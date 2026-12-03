@@ -2267,5 +2267,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "published_at": "2026-12-03T17:18:51.575324+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "source_name": "Cloudflare Blog",
+      "published_at": "2026-12-03T12:13:29+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 494
+    }
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "published_at": "2026-12-03T17:18:51.577766+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "source_name": "Ars Technica AI",
+      "published_at": "2026-12-02T19:21:36+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "published_at": "2026-12-03T17:18:51.580394+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-02T19:43:05+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/amazon-makes-its-1-1-trillion-parameter-ergo-model-free-to-download/",
+    "published_at": "2026-12-03T17:18:51.581989+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Amazon makes its 1.1 trillion-parameter Ergo model free to download",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-02T21:21:11+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-03T17:18:51.584339+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-02T15:59:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+    "published_at": "2026-12-03T17:18:51.585880+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-02T12:59:04+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
