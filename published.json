@@ -2345,5 +2345,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+    "published_at": "2026-12-04T06:34:08.488841+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "MiniMax M4 now available on AI Gateway",
+      "source_name": "Vercel Blog",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "published_at": "2026-12-04T06:34:08.491212+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-03T19:21:05+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/nvidia-nemotron-4-models/",
+    "published_at": "2026-12-04T06:34:08.493279+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia’s next Nemotron models are built for coding agents that never clock out",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-03T17:32:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "published_at": "2026-12-04T06:34:08.495288+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-03T16:24:27+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/google-lists-five-ways-to-be-heard-in-ai-search-from-tiktok-to-forums/",
+    "published_at": "2026-12-04T06:34:08.497317+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google lists five ways to be heard in AI search, from TikTok to forums",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-03T07:54:49+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "published_at": "2026-12-04T06:34:08.500216+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-03T02:10:36+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
