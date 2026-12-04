@@ -2423,5 +2423,89 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "published_at": "2026-12-04T17:26:27.468483+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-04T11:23:35+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-04T17:26:27.468483+00:00"
+  },
+  {
+    "url": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
+    "published_at": "2026-12-04T17:04:06.412482+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
+      "source_name": "Adweek",
+      "published_at": "2026-12-04T11:33:05+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-04T17:25:48.667111+00:00"
+  },
+  {
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "published_at": "2026-12-04T17:25:39.504345+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-04T04:14:12Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 330
+    },
+    "updated_at": "2026-12-04T17:25:39.504345+00:00"
+  },
+  {
+    "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+    "published_at": "2026-12-04T17:04:06.417587+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "2026 App Store Awards",
+      "source_name": "Sidebar",
+      "published_at": "2026-12-04T05:02:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-04T17:25:08.359915+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/openai-safety-eval-awareness/",
+    "published_at": "2026-12-04T17:04:06.420084+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "OpenAI tested six AI models for safety — every one performed better in production",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-03T22:13:40+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-04T17:25:01.571148+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/can-you-trust-an-ai-model/",
+    "published_at": "2026-12-04T17:04:06.422654+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-03T14:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-04T17:24:50.292420+00:00"
   }
 ]
