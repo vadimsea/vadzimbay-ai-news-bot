@@ -2595,5 +2595,84 @@
       "llm_score": 5.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://vercel.com/blog/ai-sdk-7-1",
+    "published_at": "2026-12-05T16:05:28.669711+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "AI SDK 7.1",
+      "source_name": "Vercel Blog",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-05T16:05:28.669711+00:00"
+  },
+  {
+    "url": "https://github.com/weavon/weavon",
+    "published_at": "2026-12-05T16:04:27.469831+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-04T16:03:19Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 332
+    }
+  },
+  {
+    "url": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/",
+    "published_at": "2026-12-05T16:04:27.472629+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "published_at": "2026-12-05T16:04:27.475355+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
+    "published_at": "2026-12-05T16:04:27.478045+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-03T20:25:04+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/comscore-says-11-6bn-in-creator-ads-would-cost-61-6bn-on-linear-tv/",
+    "published_at": "2026-12-05T16:04:27.480775+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Comscore says $11.6bn in creator ads would cost $61.6bn on linear TV",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-04T18:32:31+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
   }
 ]
