@@ -2517,5 +2517,83 @@
       "day": "2026-12-04",
       "published_at_local": "2026-12-04T20:50:13.662090+03:00"
     }
+  },
+  {
+    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+    "published_at": "2026-12-05T06:48:40.145223+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-04T17:12:56+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "published_at": "2026-12-05T06:48:40.148132+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-05T06:48:40.150750+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-04T08:13:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/gemini-live-voice-coding/",
+    "published_at": "2026-12-05T06:48:40.155129+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-04T13:59:21+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "published_at": "2026-12-05T06:48:40.157840+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-04T10:17:36+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/",
+    "published_at": "2026-12-05T06:48:40.160471+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google AI Mode use climbs 478% as AI Overviews funnel users in, Nectiv finds",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-04T19:14:27+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
   }
 ]
