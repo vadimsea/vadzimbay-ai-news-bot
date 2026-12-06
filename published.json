@@ -2752,5 +2752,70 @@
       "llm_score": 5.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "published_at": "2026-12-06T15:33:30.346927+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-06T00:37:45Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 173
+    }
+  },
+  {
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "published_at": "2026-12-06T15:33:30.350207+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-06T09:57:43+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
+    "published_at": "2026-12-06T15:33:30.353030+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google lets exact and phrase match ads into its AI answers",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-06T09:26:23+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-06T15:33:30.355832+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-05T12:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-06T15:33:30.358666+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-03T18:44:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
