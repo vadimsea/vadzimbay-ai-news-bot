@@ -2674,5 +2674,83 @@
       "llm_score": 5.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://mistral.ai/products/vibe/",
+    "published_at": "2026-12-06T08:18:36.499233+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-05T15:38:36Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 388
+    }
+  },
+  {
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+    "published_at": "2026-12-06T08:18:36.502509+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-05T13:10:04+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "published_at": "2026-12-06T08:18:36.505288+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-05T17:22:31Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 1077
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-06T08:18:36.508038+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-04T15:41:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "published_at": "2026-12-06T08:18:36.510783+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Why not rewrite ESLint in Rust?",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-05T13:19:55Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 255
+    }
+  },
+  {
+    "url": "https://ppc.land/googles-ai-overviews-replaced-local-map-results-on-79-of-80-searches/",
+    "published_at": "2026-12-06T08:18:36.513566+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google's AI Overviews replaced local map results on 79 of 80 searches",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-05T21:43:41+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
   }
 ]
