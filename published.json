@@ -2896,5 +2896,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "published_at": "2026-12-07T16:34:01.988339+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "published_at": "2026-12-07T16:34:01.991673+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Apple could build an App Store for AI agents",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-06T19:11:59+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-07T16:34:01.994620+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-07T14:31:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published_at": "2026-12-07T16:34:01.997558+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 90
+    }
+  },
+  {
+    "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+    "published_at": "2026-12-07T16:34:02.000471+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
+      "source_name": "Marketing Dive",
+      "published_at": "2026-12-07T14:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-07T16:34:02.003376+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-07T10:11:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
