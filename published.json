@@ -2817,5 +2817,84 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "published_at": "2026-12-07T06:04:27.997438+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-05T20:04:56+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "published_at": "2026-12-07T06:04:28.001059+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "YouTube is demonetizing AI music",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-06T16:21:15+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-07T06:04:28.004171+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-06T20:07:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/",
+    "published_at": "2026-12-07T06:04:28.007098+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google's Search app pins its own contact banner over advertisers' pages",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-06T09:24:13+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://habr.com/ru/articles/1116608/?utm_campaign=1116608&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-07T07:19:04.449644+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Почему LLM так уверенно врут",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-06T18:49:41+00:00",
+      "language": "ru",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-07T07:19:04.449644+00:00"
+  },
+  {
+    "url": "https://www.computerbase.de/news/gaming/im-kampf-gegen-gta-6-fuer-pc-take-two-laesst-inzwischen-fast-14-000-repos-sperren.100683/",
+    "published_at": "2026-12-07T06:04:28.012903+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Die Bann-Lawine rollt: Take-Two lässt binnen neun Tagen fast 14.000 Repos sperren",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-05T05:30:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
