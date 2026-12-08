@@ -2974,5 +2974,84 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "published_at": "2026-12-08T08:03:50.278463+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-07T18:26:12+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "published_at": "2026-12-08T08:03:50.281809+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-06T22:53:09Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 585
+    }
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "published_at": "2026-12-08T08:03:50.284811+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "source_name": "GitHub Blog",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+    "published_at": "2026-12-08T08:03:50.287859+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "source_name": "Ars Technica AI",
+      "published_at": "2026-12-07T17:52:54+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "published_at": "2026-12-08T08:11:16.586691+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "source_name": "MIT Technology Review",
+      "published_at": "2026-12-07T11:21:08+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-08T08:11:16.586691+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/cognition-devin-red-teaming/",
+    "published_at": "2026-12-08T08:03:50.293897+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Devin is no longer just a coding agent — now it hacks software, too",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-07T21:27:59+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
