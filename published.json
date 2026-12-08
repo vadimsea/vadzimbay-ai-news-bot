@@ -3053,5 +3053,86 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "published_at": "2026-12-08T15:04:19.657134+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-07T21:20:41Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 325
+    }
+  },
+  {
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "published_at": "2026-12-08T15:04:19.660692+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-07T22:09:17+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "published_at": "2026-12-08T15:04:19.663780+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "source_name": "Wired",
+      "published_at": "2026-12-08T08:53:06+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-08T15:05:37.600040+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-08T15:04:19.666905+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-07T06:39:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-08T15:04:19.670087+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-08T15:05:25.261573+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-08T15:04:19.673215+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-07T07:51:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-08T15:05:15.958454+00:00"
   }
 ]
