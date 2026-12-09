@@ -3216,5 +3216,83 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-09T08:22:31.101019+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+    "published_at": "2026-12-09T16:18:38.879323+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "source_name": "Ars Technica AI",
+      "published_at": "2026-12-08T17:14:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "published_at": "2026-12-09T16:18:38.883571+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "published_at": "2026-12-09T16:18:38.886853+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source_name": "MIT Technology Review",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-09T16:18:38.890105+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-08T18:47:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/perplexity-hands-its-software-work-to-a-rival-openais-codex/",
+    "published_at": "2026-12-09T16:18:38.893328+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Perplexity hands its software work to a rival: OpenAI's Codex",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-09T10:21:08+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "published_at": "2026-12-09T16:18:38.896433+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
