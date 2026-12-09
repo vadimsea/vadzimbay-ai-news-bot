@@ -3134,5 +3134,87 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-08T15:05:15.958454+00:00"
+  },
+  {
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "published_at": "2026-12-09T08:18:31.277451+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "published_at": "2026-12-09T08:18:31.281223+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-08T21:03:07+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-09T08:20:58.987697+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "published_at": "2026-12-09T08:18:31.284427+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-09T08:21:08.217700+00:00"
+  },
+  {
+    "url": "https://github.com/google/anneal",
+    "published_at": "2026-12-09T08:18:31.287553+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-09T03:30:24Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 241
+    },
+    "updated_at": "2026-12-09T08:21:15.922315+00:00"
+  },
+  {
+    "url": "https://t3n.de/news/claude-opus-setzt-sich-ueber-prompts-hinweg-1777401/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-09T08:18:31.290708+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude Opus 5.5 setzt sich häufig über deine Prompts hinweg: So rechtfertigt das KI-Modell die Änderungen",
+      "source_name": "t3n",
+      "published_at": "2026-12-08T09:00:48+00:00",
+      "language": "de",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "published_at": "2026-12-09T08:18:31.293861+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-09T08:22:31.101019+00:00"
   }
 ]
