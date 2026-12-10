@@ -3294,5 +3294,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "published_at": "2026-12-10T07:33:47.040761+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "How much water and electricity does AI use?",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 236
+    }
+  },
+  {
+    "url": "https://olo-desktop.com/",
+    "published_at": "2026-12-10T07:33:47.043150+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-09T21:29:44Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 358
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+    "published_at": "2026-12-10T07:33:47.045108+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-09T17:59:47+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+    "published_at": "2026-12-10T07:33:47.047035+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Inside a Figma PM’s AI toolkit",
+      "source_name": "Figma Blog",
+      "published_at": "2026-12-09T00:04:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-10T07:33:47.055026+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-09T17:55:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+    "published_at": "2026-12-10T07:33:47.057105+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-08T19:18:26+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
