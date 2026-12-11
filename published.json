@@ -3372,5 +3372,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "published_at": "2026-12-11T08:34:00.892406+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source_name": "Google DeepMind Blog",
+      "published_at": "2026-12-10T13:59:25+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 292
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-11T08:34:00.896202+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-08T20:49:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "published_at": "2026-12-11T08:34:00.899393+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-10T12:11:35Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 3004
+    }
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "published_at": "2026-12-11T08:34:00.902581+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-10T20:20:21+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://chrome.dev/css-wrapped-2026/",
+    "published_at": "2026-12-11T08:34:00.905759+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "CSS Wrapped 2026",
+      "source_name": "Sidebar",
+      "published_at": "2026-12-10T05:03:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-11T08:34:00.908811+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Formulare statt langer Frage-Antwort-Runden: Google lässt KI-Agenten UIs bauen",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-10T13:16:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
