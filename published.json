@@ -3450,5 +3450,85 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "published_at": "2026-12-11T17:04:01.874742+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "State of AI 2026",
+      "source_name": "Sidebar",
+      "published_at": "2026-12-10T05:01:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 630
+    }
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "published_at": "2026-12-11T17:04:01.877392+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source_name": "Google AI Blog",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 94
+    }
+  },
+  {
+    "url": "https://thenewstack.io/proton-lumo-code-privacy/",
+    "published_at": "2026-12-11T17:04:01.879540+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-10T11:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-11T17:04:01.881648+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-10T17:59:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "published_at": "2026-12-11T17:04:01.883777+00:00",
+    "status": "rejected",
+    "metadata": {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "source_name": "TechCrunch Apps",
+      "published_at": "2026-12-09T17:50:19+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-11T17:05:47.616321+00:00"
+  },
+  {
+    "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+    "published_at": "2026-12-11T17:05:25.795237+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "source_name": "Latent Space",
+      "published_at": "2026-12-09T12:07:44+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-11T17:05:25.795237+00:00"
   }
 ]
