@@ -3609,5 +3609,84 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "published_at": "2026-12-12T14:04:23.967971+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-11T20:45:53+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "published_at": "2026-12-12T14:04:23.971166+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "published_at": "2026-12-12T14:04:23.975031+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-11T07:41:20+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.computerbase.de/news/apps/discord-phoenix-neuer-rust-client-soll-ueber-80-prozent-weniger-ram-belegen.100778/",
+    "published_at": "2026-12-12T14:04:23.977755+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Discord Phoenix: Der RAM-Fresser geht auf Radikaldiät",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-11T15:35:00+00:00",
+      "language": "de",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/only-37-of-global-brands-plan-bigger-media-budgets-for-2027-wfa-finds/",
+    "published_at": "2026-12-12T14:04:23.980474+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Only 37% of global brands plan bigger media budgets for 2027, WFA finds",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-12T10:03:37+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+    "published_at": "2026-12-12T14:04:52.654929+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-12T12:41:15+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-12T14:04:52.654929+00:00"
   }
 ]
