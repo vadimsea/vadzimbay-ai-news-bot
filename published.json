@@ -3688,5 +3688,83 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-12T14:04:52.654929+00:00"
+  },
+  {
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "published_at": "2026-12-13T07:04:15.213534+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source_name": "Latent Space",
+      "published_at": "2026-12-12T04:30:34+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "published_at": "2026-12-13T07:04:15.216719+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-12T21:35:37Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 116
+    }
+  },
+  {
+    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+    "published_at": "2026-12-13T07:04:15.219431+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-12T18:41:18+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "published_at": "2026-12-13T07:04:15.222090+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "source_name": "Smashing Magazine",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/claude-code-bun-aot/",
+    "published_at": "2026-12-13T07:04:15.224620+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/metas-muse-for-small-business-reaches-australia-with-6-new-connectors/",
+    "published_at": "2026-12-13T07:04:15.227229+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Meta's Muse for Small Business reaches Australia with 6 new connectors",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-12T17:23:59+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
   }
 ]
