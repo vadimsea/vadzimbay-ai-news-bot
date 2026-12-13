@@ -3766,5 +3766,83 @@
       "llm_score": 5.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "published_at": "2026-12-13T16:18:24.267113+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-13T14:35:39+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "published_at": "2026-12-13T16:18:24.271582+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "source_name": "Wired",
+      "published_at": "2026-12-13T11:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "published_at": "2026-12-13T16:18:24.328935+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-12T20:33:39Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 135
+    }
+  },
+  {
+    "url": "https://ppc.land/fast-to-build-slow-to-load-81-of-ai-built-sites-fail-googles-speed-test/",
+    "published_at": "2026-12-13T16:18:24.332806+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Fast to build, slow to load: 81% of AI-built sites fail Google's speed test",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-13T08:05:17+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "published_at": "2026-12-13T16:18:24.336538+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "source_name": "Ars Technica AI",
+      "published_at": "2026-12-10T17:25:57+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "published_at": "2026-12-13T16:18:24.340268+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-13T15:08:42+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
