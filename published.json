@@ -3844,5 +3844,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "published_at": "2026-12-14T08:33:55.949849+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-13T19:39:58Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 502
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-14T08:33:55.954371+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-12T09:42:00+00:00",
+      "language": "de",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "published_at": "2026-12-14T08:33:55.958175+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Young viewers are losing interest in AI-made content",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-14T01:37:28Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 471
+    }
+  },
+  {
+    "url": "https://ppc.land/googles-dv360-api-v5-exits-beta-with-lookalike-targeting-for-line-items/",
+    "published_at": "2026-12-14T08:33:55.961995+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google's DV360 API v5 exits beta with lookalike targeting for line items",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-13T20:29:59+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "published_at": "2026-12-14T08:33:55.966397+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A Language For Nobody",
+      "source_name": "Lobsters",
+      "published_at": "2026-12-14T06:21:04+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 80
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "published_at": "2026-12-14T08:33:55.970162+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
