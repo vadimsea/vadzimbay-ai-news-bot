@@ -3922,5 +3922,84 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+    "published_at": "2026-12-14T17:18:50.461339+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-14T11:52:31Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 1276
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "published_at": "2026-12-14T17:18:50.465883+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.adweek.com/media/metas-muse-drove-9x-more-conversions-than-chatgpt-for-this-tea-brand/",
+    "published_at": "2026-12-14T17:37:19.418488+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Meta’s Muse Drove 9X More Conversions Than ChatGPT for This Tea Brand",
+      "source_name": "Adweek",
+      "published_at": "2026-12-14T05:00:28+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-14T17:37:19.418488+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-14T17:18:50.473701+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Мы научили одну программу понимать 20 ИИ-агентов. У каждого свой способ сказать «я жду вас» — и половина врёт",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-14T13:33:35+00:00",
+      "language": "ru",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-14T17:18:50.477622+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+    "published_at": "2026-12-14T17:18:50.481581+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-14T16:02:30+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
