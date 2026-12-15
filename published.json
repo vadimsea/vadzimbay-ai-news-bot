@@ -4089,5 +4089,86 @@
       "day": "2026-12-15",
       "published_at_local": "2026-12-15T12:45:40.173242+03:00"
     }
+  },
+  {
+    "url": "https://openai.com/index/meet-skydive",
+    "published_at": "2026-12-15T16:04:05.956695+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Meet Skydive",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 1578
+    }
+  },
+  {
+    "url": "https://martech.org/where-ai-fits-in-social-media-and-where-humans-must-lead/",
+    "published_at": "2026-12-15T16:05:29.485994+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Where AI fits in social media (and where humans must lead)",
+      "source_name": "MarTech",
+      "published_at": "2026-12-15T13:51:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-15T16:05:29.485994+00:00"
+  },
+  {
+    "url": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-15T16:04:05.962970+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-15T09:11:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.figma.com/blog/workflow-lab-mcp/",
+    "published_at": "2026-12-15T16:05:06.576545+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Workflow lab: From existing code to editable designs with MCP",
+      "source_name": "Figma Blog",
+      "published_at": "2026-12-14T20:21:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-15T16:05:06.576545+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-15T16:04:05.968470+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Azure DevOps Integration Arrives in the GitHub Copilot App",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-15T09:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "published_at": "2026-12-15T16:04:49.108001+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-15T12:24:20+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-15T16:04:49.108001+00:00"
   }
 ]
