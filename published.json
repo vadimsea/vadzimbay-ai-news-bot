@@ -4001,5 +4001,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://github.com/gradiated/grad",
+    "published_at": "2026-12-15T07:18:47.832064+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-14T17:25:06Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 186
+    }
+  },
+  {
+    "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+    "published_at": "2026-12-15T07:18:47.835388+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-14T18:52:49+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "published_at": "2026-12-15T07:18:47.838399+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+    "published_at": "2026-12-15T07:18:47.841221+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-14T17:51:19+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/gemini-live-keeps-working-after-users-hang-up-free-in-70-languages/",
+    "published_at": "2026-12-15T07:18:47.844077+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Gemini Live keeps working after users hang up, free in 70+ languages",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-15T03:45:50+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/Discord-Early-Access-des-neuen-Clients-mit-Rust-beginnt-11558737.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-15T07:18:47.846875+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Discord: Early Access des neuen Clients mit Rust beginnt",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-13T15:14:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
