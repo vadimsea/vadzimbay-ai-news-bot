@@ -4170,5 +4170,83 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-15T16:04:49.108001+00:00"
+  },
+  {
+    "url": "https://www.computerbase.de/news/apps/openai-skydive-chatgpt-steuert-den-pc-in-echtzeit-per-spracheingabe.100824/",
+    "published_at": "2026-12-16T07:04:32.664773+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Skydive: ChatGPT schafft 1,6 Stunden menschliche PC-Arbeit in 2 Minuten (Update)",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-15T07:29:00+00:00",
+      "language": "de",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://t3n.de/news/google-gemini-agent-1778682/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-16T07:04:32.668330+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Gemini Agent ist da – wer jetzt schon auf den neuen KI-Assistenten von Google zugreifen kann",
+      "source_name": "t3n",
+      "published_at": "2026-12-15T10:30:41+00:00",
+      "language": "de",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/github-noodles-coding-agents/",
+    "published_at": "2026-12-16T07:04:32.671383+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-15T19:30:23+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+    "published_at": "2026-12-16T07:04:32.674321+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "source_name": "Figma Blog",
+      "published_at": "2026-12-15T15:05:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "published_at": "2026-12-16T07:04:32.677221+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "source_name": "GitHub Blog",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "published_at": "2026-12-16T07:04:32.680102+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-15T16:30:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
