@@ -4248,5 +4248,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://t3n.de/news/ai-hulud-virus-ki-coding-agenten-1778821/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-16T15:48:41.274228+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten",
+      "source_name": "t3n",
+      "published_at": "2026-12-16T10:10:58+00:00",
+      "language": "de",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "published_at": "2026-12-16T15:48:41.280372+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-16T09:08:30+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "published_at": "2026-12-16T15:48:41.284774+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "source_name": "Wired",
+      "published_at": "2026-12-15T10:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-16T15:48:41.289120+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-16T14:56:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/gpt-astra-upgrade-comparison/",
+    "published_at": "2026-12-16T15:48:41.293407+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+    "published_at": "2026-12-16T15:48:41.297689+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "source_name": "TechCrunch Apps",
+      "published_at": "2026-12-15T16:07:47+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
