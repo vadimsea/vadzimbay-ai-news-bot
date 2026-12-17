@@ -4336,5 +4336,84 @@
       "day": "2026-12-16",
       "published_at_local": "2026-12-16T22:23:09.297633+03:00"
     }
+  },
+  {
+    "url": "https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html",
+    "published_at": "2026-12-17T08:48:49.968730+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen",
+      "source_name": "Golem.de",
+      "published_at": "2026-12-17T07:32:01+00:00",
+      "language": "de",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
+    "published_at": "2026-12-17T08:48:49.973790+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-17T00:04:32Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 376
+    }
+  },
+  {
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "published_at": "2026-12-17T08:48:49.978063+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-15T21:09:49+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+    "published_at": "2026-12-17T08:48:49.982355+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-16T23:01:14+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate",
+    "published_at": "2026-12-17T08:57:07.044023+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Iconic music festival's anti-AI logo sparks fierce debate",
+      "source_name": "Creative Bloq",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-17T08:57:07.044023+00:00"
+  },
+  {
+    "url": "https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/",
+    "published_at": "2026-12-17T08:48:49.990935+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google puts ads inside its AI search answers in Brazil and Mexico",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-17T07:49:15+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
