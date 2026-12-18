@@ -4575,6 +4575,7 @@
     }
   },
   {
+<<<<<<< Updated upstream
     "url": "promo://programmer_bot_weekly/2026-12-18",
     "published_at": "2026-12-18T15:40:43.375048+00:00",
     "status": "promo",
@@ -4582,6 +4583,70 @@
       "promo_key": "programmer_bot_weekly",
       "day": "2026-12-18",
       "published_at_local": "2026-12-18T18:40:42.889341+03:00"
+=======
+    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+    "published_at": "2026-12-18T14:19:49.391525+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-18T11:49:29+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "published_at": "2026-12-18T14:19:49.396516+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Evidence from scaling agents at Anthropic",
+      "source_name": "Sidebar",
+      "published_at": "2026-12-17T08:23:52+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 39
+    }
+  },
+  {
+    "url": "https://github.com/web-casa/divemakeup",
+    "published_at": "2026-12-18T14:19:49.401001+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-18T05:30:04Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 176
+    }
+  },
+  {
+    "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+    "published_at": "2026-12-18T14:19:49.405455+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-18T10:39:24+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+    "published_at": "2026-12-18T14:19:49.409965+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-18T11:05:32+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+>>>>>>> Stashed changes
     }
   }
 ]
