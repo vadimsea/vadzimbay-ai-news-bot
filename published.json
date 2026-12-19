@@ -8,5 +8,83 @@
       "day": "2026-12-18",
       "published_at_local": "2026-12-18T20:30:23.277018+03:00"
     }
+  },
+  {
+    "url": "https://www.anthropic.com/conjectures",
+    "published_at": "2026-12-19T08:19:01.539475+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Introducing Claude Conjectures",
+      "source_name": "Anthropic News",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 669
+    }
+  },
+  {
+    "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+    "published_at": "2026-12-19T08:19:01.540408+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-18T17:43:37+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published_at": "2026-12-19T08:19:01.540923+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 435
+    }
+  },
+  {
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "published_at": "2026-12-19T08:19:01.541365+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-18T20:56:56Z",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 255
+    }
+  },
+  {
+    "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/",
+    "published_at": "2026-12-19T08:19:01.541769+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "With ChatGPT for Marketing, OpenAI Makes a Direct Play for the Marketing Department",
+      "source_name": "Adweek",
+      "published_at": "2026-12-18T12:00:11+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+    "published_at": "2026-12-19T08:19:01.542183+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-18T11:49:29+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
   }
 ]
