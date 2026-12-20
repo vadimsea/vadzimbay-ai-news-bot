@@ -164,5 +164,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://dumpclaude.com/",
+    "published_at": "2026-12-20T06:33:32.701351+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-19T21:29:21Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 252
+    }
+  },
+  {
+    "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "published_at": "2026-12-20T06:33:32.701918+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-19T14:30:32+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+    "published_at": "2026-12-20T06:33:32.702388+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-19T15:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html",
+    "published_at": "2026-12-20T06:33:32.702820+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI: OpenAIs neues Modell soll PINs aus Videos erraten können",
+      "source_name": "Golem.de",
+      "published_at": "2026-12-18T08:52:02+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/walmart-turns-its-creators-into-a-paid-ad-product-starting-with-p-g/",
+    "published_at": "2026-12-20T06:33:32.703285+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Walmart turns its creators into a paid ad product, starting with P&G",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-19T10:03:58+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "published_at": "2026-12-20T06:33:32.703724+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-19T15:15:45Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 331
+    }
   }
 ]
