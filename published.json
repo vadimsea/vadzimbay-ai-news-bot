@@ -242,5 +242,84 @@
       "llm_score": 8.0,
       "hn_points": 331
     }
+  },
+  {
+    "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+    "published_at": "2026-12-20T16:33:58.935741+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-20T13:58:05+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "published_at": "2026-12-20T16:33:58.936815+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-20T11:59:15+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+    "published_at": "2026-12-20T16:35:37.180268+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-18T16:01:47+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-20T16:35:37.180268+00:00"
+  },
+  {
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "published_at": "2026-12-20T16:33:58.937926+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-20T07:48:49Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 378
+    }
+  },
+  {
+    "url": "https://ppc.land/google-bills-its-full-duplex-voice-ai-0-09-a-minute-silence-included/",
+    "published_at": "2026-12-20T16:33:58.938438+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google bills its full-duplex voice AI $0.09 a minute, silence included",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-19T09:55:05+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+    "published_at": "2026-12-20T16:33:58.939000+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-20T10:00:20+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
