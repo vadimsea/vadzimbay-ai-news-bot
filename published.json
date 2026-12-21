@@ -399,5 +399,57 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://openai.com/index/voyager",
+    "published_at": "2026-12-21T16:48:33.001544+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Introducing OpenAI Voyager",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 321
+    }
+  },
+  {
+    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+    "published_at": "2026-12-21T16:48:33.002363+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-21T10:52:47+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-21T16:48:33.003004+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-21T15:39:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "published_at": "2026-12-21T16:48:33.003706+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-20T13:15:42+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
