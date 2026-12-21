@@ -321,5 +321,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "published_at": "2026-12-21T08:33:43.056763+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Goodbye, Anthropic",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-20T23:50:36Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 1245
+    }
+  },
+  {
+    "url": "https://github.com/LEXUGE/robotic",
+    "published_at": "2026-12-21T08:33:43.057436+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Block Anthropic traffic from your websites",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-20T12:37:23Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 1539
+    }
+  },
+  {
+    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+    "published_at": "2026-12-21T08:33:43.057890+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-20T11:15:08+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-21T08:33:43.058355+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-20T18:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+    "published_at": "2026-12-21T08:33:43.058794+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-20T14:58:30+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 27
+    }
+  },
+  {
+    "url": "https://t3n.de/news/openai-stellt-gpt-live-1-2-vor-wie-dir-das-neue-ki-modell-den-alltag-erleichtern-soll-1779402/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-21T08:33:43.059199+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll",
+      "source_name": "t3n",
+      "published_at": "2026-12-19T16:22:17+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
