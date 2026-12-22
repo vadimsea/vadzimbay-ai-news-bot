@@ -539,5 +539,83 @@
       "day": "2026-12-22",
       "published_at_local": "2026-12-22T19:35:21.152147+03:00"
     }
+  },
+  {
+    "url": "https://google.github.io/GNM/",
+    "published_at": "2026-12-22T17:19:03.630661+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-21T20:41:55Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 164
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "published_at": "2026-12-22T17:19:03.631429+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-21T19:00:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 24
+    }
+  },
+  {
+    "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+    "published_at": "2026-12-22T17:19:03.631923+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-21T20:30:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "published_at": "2026-12-22T17:19:03.632403+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-22T15:58:09Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 266
+    }
+  },
+  {
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "published_at": "2026-12-22T17:19:03.633034+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Bringing real-time security oversight to AI agents",
+      "source_name": "Google DeepMind Blog",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.marketingdive.com/news/chatgpt-releases-plug-in-designed-to-help-marketers-master-tech-stack/886423/",
+    "published_at": "2026-12-22T17:19:03.633532+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "ChatGPT releases plug-in designed to help marketers master tech stack",
+      "source_name": "Marketing Dive",
+      "published_at": "2026-12-21T16:28:00+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
   }
 ]
