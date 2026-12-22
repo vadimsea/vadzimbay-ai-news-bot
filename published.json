@@ -451,5 +451,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "published_at": "2026-12-22T08:18:47.062570+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 356
+    }
+  },
+  {
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "published_at": "2026-12-22T08:18:47.063442+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Highlights from Git 2.98",
+      "source_name": "GitHub Blog",
+      "published_at": "2026-12-21T17:30:16+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 203
+    }
+  },
+  {
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "published_at": "2026-12-22T08:18:47.064134+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-22T00:09:39Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 379
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-22T08:18:47.064853+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-21T22:12:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://t3n.de/news/muse-glimmer-1-5-was-metas-neues-modell-kann-und-wo-es-eine-klare-schwaeche-hat-1779462/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-22T08:18:47.065555+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Muse Glimmer 1.5: Was Metas neues Modell kann  – und wo es eine klare Schwäche hat",
+      "source_name": "t3n",
+      "published_at": "2026-12-21T11:30:39+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.jonat.li/writing/share-your-traces",
+    "published_at": "2026-12-22T08:18:47.066251+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-21T20:45:25Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 792
+    }
   }
 ]
