@@ -617,5 +617,83 @@
       "llm_score": 5.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://aurorasilicon.org/",
+    "published_at": "2026-12-23T06:48:23.458461+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Linux on Apple Silicon M1-M6",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-22T13:38:26Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 817
+    }
+  },
+  {
+    "url": "https://thenewstack.io/claude-3d-builds-cad/",
+    "published_at": "2026-12-23T06:48:23.459469+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+    "published_at": "2026-12-23T06:48:23.460414+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-22T08:25:09+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "published_at": "2026-12-23T06:48:23.461279+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://mistral.ai/pricing/",
+    "published_at": "2026-12-23T06:48:23.462134+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-22T22:02:33Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 247
+    }
+  },
+  {
+    "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/",
+    "published_at": "2026-12-23T06:48:23.463002+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google to AI agents: hands off DV360, use the service entrance",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-22T21:04:37+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
