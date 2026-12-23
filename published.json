@@ -695,5 +695,84 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+    "published_at": "2026-12-23T15:18:26.054856+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-23T15:06:09+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "published_at": "2026-12-23T15:18:26.055808+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-23T06:40:37Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 168
+    }
+  },
+  {
+    "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+    "published_at": "2026-12-23T15:18:26.056511+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Using GitHub from IPv6-only hosts",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-23T07:02:00Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 124
+    }
+  },
+  {
+    "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
+    "published_at": "2026-12-23T15:18:26.057182+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Bought or Earned? How Brands Got Into AI Answers in 2026",
+      "source_name": "Adweek",
+      "published_at": "2026-12-23T06:00:00+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "published_at": "2026-12-23T15:18:26.057836+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude is refusing to do a ton of math now",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-23T15:13:22+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "published_at": "2026-12-23T15:21:55.129730+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-23T15:21:55.129730+00:00"
   }
 ]
