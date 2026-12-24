@@ -774,5 +774,83 @@
       "hn_points": 0
     },
     "updated_at": "2026-12-23T15:21:55.129730+00:00"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published_at": "2026-12-24T06:34:03.667049+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A Sonnet for Another Machine",
+      "source_name": "OpenAI Blog",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 319
+    }
+  },
+  {
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "published_at": "2026-12-24T06:34:03.668290+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-23T17:46:50Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 399
+    }
+  },
+  {
+    "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+    "published_at": "2026-12-24T06:34:03.669335+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "published_at": "2026-12-24T06:34:03.670515+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-23T20:23:10+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 94
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "published_at": "2026-12-24T06:34:03.671551+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.computerbase.de/news/apps/openai-voyager-fruehere-zugriffe-fuer-entwicklung-und-forschung-auf-neue-ki-modelle.100960/",
+    "published_at": "2026-12-24T06:34:03.674624+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Voyager: Frühere Zugriffe für Ent­wick­­lung und For­schung auf neue KI-Modelle",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-22T20:09:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
