@@ -852,5 +852,84 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "published_at": "2026-12-24T17:18:32.707058+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-24T11:33:09Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 721
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "published_at": "2026-12-24T17:20:26.488750+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-24T17:20:26.488750+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+    "published_at": "2026-12-24T17:18:32.709597+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "published_at": "2026-12-24T17:18:32.710649+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "source_name": "Wired",
+      "published_at": "2026-12-23T10:30:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 151
+    }
+  },
+  {
+    "url": "https://ppc.land/google-shows-agencies-which-clients-trail-rivals-in-ai-search/",
+    "published_at": "2026-12-24T17:18:32.711706+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google shows agencies which clients trail rivals in AI search",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-23T21:04:03+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-24T17:18:32.712758+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-23T21:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
