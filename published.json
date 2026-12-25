@@ -931,5 +931,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/70477",
+    "published_at": "2026-12-25T06:34:01.755296+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-24T20:02:13Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 474
+    }
+  },
+  {
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "published_at": "2026-12-25T06:34:01.756283+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Rust 1.101",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-24T14:10:34Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 186
+    }
+  },
+  {
+    "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+    "published_at": "2026-12-25T06:34:01.757039+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-24T08:50:06+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "published_at": "2026-12-25T06:34:01.757748+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/when-one-youtube-creator-drives-70-of-sales-google-calls-it-a-risk/",
+    "published_at": "2026-12-25T06:34:01.758504+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "When one YouTube creator drives 70% of sales, Google calls it a risk",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-22T20:49:20+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+    "published_at": "2026-12-25T06:34:01.759228+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-23T22:25:48+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
