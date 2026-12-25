@@ -1011,6 +1011,7 @@
     }
   },
   {
+<<<<<<< Updated upstream
     "url": "promo://programmer_bot_weekly/2026-12-25",
     "published_at": "2026-12-25T16:24:06.433983+00:00",
     "status": "promo",
@@ -1018,6 +1019,70 @@
       "promo_key": "programmer_bot_weekly",
       "day": "2026-12-25",
       "published_at_local": "2026-12-25T19:24:05.967734+03:00"
+=======
+    "url": "https://t3n.de/news/anthropic-ki-agenten-metr-1779960/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-25T15:33:59.293310+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic: KI-Agenten entziehen sich der Überprüfung durch Menschen und KI-Modelle",
+      "source_name": "t3n",
+      "published_at": "2026-12-23T20:59:31+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.computerbase.de/news/apps/anthropic-ki-agenten-koennen-ki-modelle-unbemerkt-sabotieren.100964/",
+    "published_at": "2026-12-25T15:33:59.294375+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic: KI-Agenten können KI-Modelle unbe­merkt sabotieren",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-23T11:10:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+    "published_at": "2026-12-25T15:33:59.299606+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "source_name": "Vercel Blog",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://habr.com/ru/companies/ru_mts/articles/1107364/?utm_campaign=1107364&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-25T15:33:59.301402+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "ImpactBench: попытка измерить, как ИИ ведет себя по отношению к человеку",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-25T12:35:15+00:00",
+      "language": "ru",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+    "published_at": "2026-12-25T15:33:59.302227+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-23T18:11:58+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+>>>>>>> Stashed changes
     }
   }
 ]
