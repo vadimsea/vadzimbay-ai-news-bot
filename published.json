@@ -1009,5 +1009,15 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "promo://programmer_bot_weekly/2026-12-25",
+    "published_at": "2026-12-25T16:24:06.433983+00:00",
+    "status": "promo",
+    "metadata": {
+      "promo_key": "programmer_bot_weekly",
+      "day": "2026-12-25",
+      "published_at_local": "2026-12-25T19:24:05.967734+03:00"
+    }
   }
 ]
