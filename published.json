@@ -86,5 +86,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "published_at": "2026-12-26T15:03:52.202343+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-26T08:12:33+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "published_at": "2026-12-26T15:03:52.202856+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+    "published_at": "2026-12-26T15:03:52.203256+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-23T22:25:48+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "published_at": "2026-12-26T15:03:52.203636+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A proposal for a new KDE design system",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-25T04:38:21Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 303
+    }
+  },
+  {
+    "url": "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
+    "published_at": "2026-12-26T15:03:52.204021+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia sells the chips. Four senators worry about it owning the shop",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-24T22:00:01+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-26T15:03:52.204749+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
