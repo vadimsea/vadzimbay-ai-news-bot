@@ -8,5 +8,83 @@
       "day": "2026-12-25",
       "published_at_local": "2026-12-25T21:29:50.236811+03:00"
     }
+  },
+  {
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "published_at": "2026-12-26T06:33:55.711897+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-24T11:33:09Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 1272
+    }
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/70477",
+    "published_at": "2026-12-26T06:33:55.712314+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-24T20:02:13Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 520
+    }
+  },
+  {
+    "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+    "published_at": "2026-12-26T06:33:55.712765+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-24T19:09:02+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "published_at": "2026-12-26T06:33:55.713075+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-23T18:51:10+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-26T06:33:55.713408+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-23T21:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/accessibility-tree/",
+    "published_at": "2026-12-26T06:33:55.713730+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Accessibility tree",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-25T20:33:05+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
