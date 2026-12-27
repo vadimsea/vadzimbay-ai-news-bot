@@ -164,5 +164,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-27T07:48:37.538935+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-27T00:21:35+00:00",
+      "language": "ru",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "published_at": "2026-12-27T07:48:37.539503+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-26T16:19:19Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 969
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-27T07:48:37.540006+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-26T20:19:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/algorithmic-media-buying/",
+    "published_at": "2026-12-27T07:48:37.540543+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Algorithmic media buying",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-26T18:25:38+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "published_at": "2026-12-27T07:48:37.541037+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+    "published_at": "2026-12-27T07:48:37.541492+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
