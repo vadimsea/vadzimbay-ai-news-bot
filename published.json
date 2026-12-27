@@ -242,5 +242,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+    "published_at": "2026-12-27T14:33:36.093853+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-24T20:17:09+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "published_at": "2026-12-27T14:33:36.094511+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-27T10:45:24+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
+    "published_at": "2026-12-27T14:33:36.094968+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
+      "source_name": "Golem.de",
+      "published_at": "2026-12-26T09:54:02+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-27T14:33:36.095375+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-27T11:18:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/openai-names-three-chatgpt-search-ranking-factors-authority-isnt-listed/",
+    "published_at": "2026-12-27T14:33:36.095781+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI names three ChatGPT search ranking factors. Authority isn't listed",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-27T09:46:19+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-27T14:33:36.098386+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-26T18:44:04+00:00",
+      "language": "ru",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
