@@ -320,5 +320,83 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "published_at": "2026-12-28T07:48:44.394758+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source_name": "Google DeepMind Blog",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 175
+    }
+  },
+  {
+    "url": "https://chunkofcoal.com/posts/gpu-json/",
+    "published_at": "2026-12-28T07:48:44.395300+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "source_name": "Lobsters",
+      "published_at": "2026-12-27T16:49:14+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 548
+    }
+  },
+  {
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "published_at": "2026-12-28T07:48:44.395780+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-26T15:20:23Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 275
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-28T07:48:44.396244+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-28T06:06:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/",
+    "published_at": "2026-12-28T07:48:44.396638+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google ends 2026 with more AI search data. The queries stay hidden",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-27T21:32:58+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "published_at": "2026-12-28T07:48:44.397053+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-27T09:16:39Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 547
+    }
   }
 ]
