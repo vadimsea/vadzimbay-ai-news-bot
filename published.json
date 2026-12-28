@@ -398,5 +398,84 @@
       "llm_score": 9.0,
       "hn_points": 547
     }
+  },
+  {
+    "url": "https://somebodygpt.com/",
+    "published_at": "2026-12-28T15:36:33.566202+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-28T12:39:41Z",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 185
+    },
+    "updated_at": "2026-12-28T15:36:33.566202+00:00"
+  },
+  {
+    "url": "https://habr.com/ru/articles/1126156/?utm_campaign=1126156&utm_source=habrahabr&utm_medium=rss",
+    "published_at": "2026-12-28T15:34:00.563766+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic написала конституцию для ИИ (спойлер — себе забыла)",
+      "source_name": "Habr AI",
+      "published_at": "2026-12-28T11:49:49+00:00",
+      "language": "ru",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/agentic-ai-security-data/",
+    "published_at": "2026-12-28T15:34:00.564399+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-28T14:32:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-28T15:34:00.566044+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-27T19:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+    "published_at": "2026-12-28T15:34:00.566703+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The big CG and animation trends that will shape 2027, according to Autodesk",
+      "source_name": "Creative Bloq",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "published_at": "2026-12-28T15:34:00.567385+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
