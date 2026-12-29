@@ -555,5 +555,85 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "published_at": "2026-12-29T14:04:45.488965+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-29T11:11:29+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 209
+    },
+    "updated_at": "2026-12-29T14:04:45.488965+00:00"
+  },
+  {
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "published_at": "2026-12-29T14:04:07.578397+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-29T09:35:14+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+    "published_at": "2026-12-29T14:04:07.579036+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Auto Routing is now available on AI Gateway",
+      "source_name": "Vercel Blog",
+      "published_at": "2026-12-26T23:44:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/openai-paused-its-ai-41-times-in-33-of-them-its-own-controls-had-failed/",
+    "published_at": "2026-12-29T14:04:07.579583+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI paused its AI 41 times. In 33 of them, its own controls had failed",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-29T08:08:22+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://yazlabs.com/case-studies/drawerllm/",
+    "published_at": "2026-12-29T14:05:24.166526+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "DrawerLLM: Always on local AI Server for the tablets sitting in your drawer",
+      "source_name": "Lobsters",
+      "published_at": "2026-12-29T10:56:55+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-29T14:05:24.166526+00:00"
+  },
+  {
+    "url": "https://thenewstack.io/claude-generated-ci-checks/",
+    "published_at": "2026-12-29T14:04:07.580714+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-28T22:18:29+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
