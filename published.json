@@ -477,5 +477,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-29T07:33:56.763036+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-29T06:03:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+    "published_at": "2026-12-29T07:33:56.763938+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-27T14:19:17+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+    "published_at": "2026-12-29T07:33:56.764640+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-28T18:44:24+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/contextual-matching/",
+    "published_at": "2026-12-29T07:33:56.765321+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Contextual matching",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-28T22:54:39+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.computerbase.de/news/apps/claude-desktop-anthropic-soll-heimlich-nutzer-pc-durchleuchtet-haben.101005/",
+    "published_at": "2026-12-29T07:33:56.765992+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Claude Desktop: Anthropic soll heimlich Nut­zer-PC durchleuch­tet haben",
+      "source_name": "ComputerBase",
+      "published_at": "2026-12-28T13:06:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "published_at": "2026-12-29T07:33:56.766682+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+      "source_name": "Heise Online",
+      "published_at": "2026-12-28T16:04:00+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
