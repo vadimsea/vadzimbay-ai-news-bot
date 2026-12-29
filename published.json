@@ -635,5 +635,15 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "promo://aten_tue/2026-12-29",
+    "published_at": "2026-12-29T17:02:47.737539+00:00",
+    "status": "promo",
+    "metadata": {
+      "promo_key": "aten_tue",
+      "day": "2026-12-29",
+      "published_at_local": "2026-12-29T20:02:47.214036+03:00"
+    }
   }
 ]
