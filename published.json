@@ -723,5 +723,15 @@
       "llm_score": 7.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "promo://remote_belarus_weekly/2026-12-30",
+    "published_at": "2026-12-30T16:54:44.366273+00:00",
+    "status": "promo",
+    "metadata": {
+      "promo_key": "remote_belarus_weekly",
+      "day": "2026-12-30",
+      "published_at_local": "2026-12-30T19:54:43.910251+03:00"
+    }
   }
 ]
