@@ -733,5 +733,84 @@
       "day": "2026-12-30",
       "published_at_local": "2026-12-30T19:54:43.910251+03:00"
     }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-30T17:19:18.527129+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-30T07:52:00+00:00",
+      "language": "en",
+      "llm_score": 8.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "published_at": "2026-12-30T17:19:18.528833+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-29T10:16:13+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "published_at": "2026-12-30T17:19:18.529946+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/llm-as-a-judge/",
+    "published_at": "2026-12-30T17:20:54.029369+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "LLM as a judge",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-30T10:42:25+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    },
+    "updated_at": "2026-12-30T17:20:54.029369+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-30T17:19:18.532121+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-30T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "published_at": "2026-12-30T17:19:18.533149+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-30T14:46:24+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
