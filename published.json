@@ -645,5 +645,83 @@
       "day": "2026-12-29",
       "published_at_local": "2026-12-29T20:02:47.214036+03:00"
     }
+  },
+  {
+    "url": "https://github.com/simeronAI/marlin",
+    "published_at": "2026-12-30T07:48:47.255890+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-29T15:45:09Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 507
+    }
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "published_at": "2026-12-30T07:48:47.256716+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Can a word-guessing game keep AI under control?",
+      "source_name": "TechCrunch AI",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "published_at": "2026-12-30T07:48:47.260745+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-28T20:16:25Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 993
+    }
+  },
+  {
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "published_at": "2026-12-30T07:48:47.261375+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-28T18:41:12+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://ppc.land/how-a-1-cap-on-display-became-27-of-the-bill-in-google-ads/",
+    "published_at": "2026-12-30T07:48:47.261952+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "How a 1% cap on Display became 27% of the bill in Google Ads",
+      "source_name": "PPC Land",
+      "published_at": "2026-12-29T16:59:13+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://t3n.de/news/anthropic-hatte-trojaner-in-claude-versteckt-so-siehst-du-ob-du-betroffen-warst-1780173/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+    "published_at": "2026-12-30T07:48:47.262543+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic hatte Trojaner in Claude versteckt: So siehst du, ob du betroffen warst",
+      "source_name": "t3n",
+      "published_at": "2026-12-29T11:00:16+00:00",
+      "language": "de",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
   }
 ]
