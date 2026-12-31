@@ -812,5 +812,83 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "published_at": "2026-12-31T07:34:09.792645+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-30T09:41:34+00:00",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
+    "published_at": "2026-12-31T07:34:09.794559+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+      "source_name": "Search Engine Journal",
+      "published_at": "2026-12-30T18:00:04+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2026-12-31T07:34:09.796207+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-31T07:06:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://latent.space/p/ai-media-2026/",
+    "published_at": "2026-12-31T07:34:09.797773+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source_name": "Latent Space",
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "published_at": "2026-12-31T07:34:09.799357+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-29T14:02:07+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "published_at": "2026-12-31T07:34:09.802242+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "source_name": "Hacker News",
+      "published_at": "2026-12-31T05:56:02Z",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 165
+    }
   }
 ]
