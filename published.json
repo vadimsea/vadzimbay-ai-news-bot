@@ -890,5 +890,57 @@
       "llm_score": 6.0,
       "hn_points": 165
     }
+  },
+  {
+    "url": "https://thenewstack.io/github-stars-ai-agents/",
+    "published_at": "2026-12-31T16:18:39.820999+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-31T00:16:29+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/",
+    "published_at": "2026-12-31T16:18:39.822242+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The Biggest Moments in Creator Marketing in 2026, Month by Month",
+      "source_name": "Adweek",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "published_at": "2026-12-31T16:18:39.823751+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source_name": "The Verge AI",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "published_at": "2026-12-31T16:18:39.824789+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "source_name": "Ahead of AI",
+      "published_at": "2026-12-31T12:06:14+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
