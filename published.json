@@ -942,5 +942,31 @@
       "llm_score": 6.0,
       "hn_points": 0
     }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2027-01-01T06:47:55.326380+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+    "published_at": "2027-01-01T06:47:55.327467+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "2026 was the year AI plagiarism became a real problem in art and design",
+      "source_name": "Creative Bloq",
+      "published_at": "2026-12-31T13:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
