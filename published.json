@@ -970,6 +970,7 @@
     }
   },
   {
+<<<<<<< Updated upstream
     "url": "promo://programmer_bot_weekly/2027-01-01",
     "published_at": "2027-01-01T17:14:15.944439+00:00",
     "status": "promo",
@@ -977,6 +978,110 @@
       "promo_key": "programmer_bot_weekly",
       "day": "2027-01-01",
       "published_at_local": "2027-01-01T20:14:15.359423+03:00"
+=======
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "published_at": "2027-01-01T15:50:55.705471+00:00",
+    "status": "published",
+    "metadata": {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "source_name": "The Decoder",
+      "published_at": "2027-01-01T13:23:51+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    },
+    "updated_at": "2027-01-01T15:50:55.705471+00:00"
+  },
+  {
+    "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2027-01-01T15:48:55.787859+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "source_name": "InfoQ",
+      "published_at": "2027-01-01T08:08:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+    "published_at": "2027-01-01T15:48:55.789452+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-31T18:05:29+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "published_at": "2027-01-01T15:48:55.790864+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "source_name": "The Decoder",
+      "published_at": "2027-01-01T14:58:32+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
+    "published_at": "2027-01-01T15:48:55.792130+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
+      "source_name": "Creative Bloq",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "language": "en",
+      "llm_score": 5.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2027-01-01T15:48:55.795821+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-31T17:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "published_at": "2027-01-01T15:48:55.799289+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "source_name": "The Decoder",
+      "published_at": "2026-12-31T12:33:29+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 50
+    }
+  },
+  {
+    "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+    "published_at": "2027-01-01T15:48:55.800703+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+      "source_name": "The New Stack",
+      "published_at": "2026-12-31T20:54:19+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+>>>>>>> Stashed changes
     }
   }
 ]
