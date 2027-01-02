@@ -8,5 +8,83 @@
       "day": "2027-01-01",
       "published_at_local": "2027-01-01T22:36:02.334790+03:00"
     }
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.49265",
+    "published_at": "2027-01-02T08:48:19.836471+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source_name": "Hacker News",
+      "published_at": "2027-01-01T20:54:03Z",
+      "language": "en",
+      "llm_score": 9.0,
+      "hn_points": 220
+    }
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "published_at": "2027-01-02T08:48:19.837188+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source_name": "The Verge AI",
+      "published_at": "2027-01-01T16:56:47+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 67
+    }
+  },
+  {
+    "url": "https://latent.space/p/ainews-grok-5/",
+    "published_at": "2027-01-02T08:48:19.837476+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source_name": "Latent Space",
+      "published_at": "2027-01-01T02:03:22+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+    "published_at": "2027-01-02T08:48:19.837783+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+      "source_name": "The New Stack",
+      "published_at": "2027-01-01T18:18:05+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "published_at": "2027-01-02T08:48:19.838158+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "source_name": "InfoQ",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "language": "en",
+      "llm_score": 7.0,
+      "hn_points": 0
+    }
+  },
+  {
+    "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+    "published_at": "2027-01-02T08:48:19.842356+00:00",
+    "status": "offered",
+    "metadata": {
+      "title": "River-1-Base now available on AI Gateway",
+      "source_name": "Vercel Blog",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "language": "en",
+      "llm_score": 6.0,
+      "hn_points": 0
+    }
   }
 ]
